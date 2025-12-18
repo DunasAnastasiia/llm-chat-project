@@ -16,7 +16,7 @@ short_description: RAG QA demo BM25 + Dense + reranker
 Це навчальний проєкт **Retrieval-Augmented Generation (RAG)** для задачі **Question Answering**: система знаходить релевантні уривки в корпусі документів і відповідає на питання, спираючись лише на знайдений контекст. :contentReference[oaicite:2]{index=2}
 
 ## Demo
-- Hugging Face Space: *(посилання після деплою)*  
+- Hugging Face Space: https://huggingface.co/spaces/DunasAB/llm-chat-project
 - GitHub: https://github.com/DunasAnastasiia/llm-chat-project
 
 ---
