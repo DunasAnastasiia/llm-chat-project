@@ -13,7 +13,7 @@ short_description: RAG QA demo BM25 + Dense + reranker
 
 # RAG QA (BM25 + Dense + OpenAI-compatible providers)
 
-Це навчальний проєкт **Retrieval-Augmented Generation (RAG)** для задачі **Question Answering**: система знаходить релевантні уривки в корпусі документів і відповідає на питання, спираючись лише на знайдений контекст. :contentReference[oaicite:2]{index=2}
+Це навчальний проєкт **Retrieval-Augmented Generation (RAG)** для задачі **Question Answering**: система знаходить релевантні уривки в корпусі документів і відповідає на питання, спираючись лише на знайдений контекст.
 
 ## Demo
 - Hugging Face Space: https://huggingface.co/spaces/DunasAB/llm-chat-project
@@ -24,7 +24,7 @@ short_description: RAG QA demo BM25 + Dense + reranker
 ## Як працює система (архітектура)
 
 **Джерело даних (Dataset)**  
-- Hugging Face dataset: `rag-datasets/rag-mini-wikipedia` :contentReference[oaicite:3]{index=3}
+- Hugging Face dataset: `rag-datasets/rag-mini-wikipedia`
 
 **Chunking**  
 - Простий character-based chunking з overlap: `chunk_chars=900`, `overlap_chars=150` 
@@ -45,7 +45,7 @@ short_description: RAG QA demo BM25 + Dense + reranker
 - В промпті LLM проситься цитувати чанки як `[1] [2] ...`, а в UI показується список retrieved chunks з `source_id` / `chunk_id`. 
 
 **UI**
-- Gradio (web app), тумблери `Use BM25 / Use Dense / Use Reranker`, поле для API key. :contentReference[oaicite:9]{index=9}
+- Gradio (web app), тумблери `Use BM25 / Use Dense / Use Reranker`, поле для API key.
 
 ## Приклади запитів: де BM25 кращий, а де Dense
 
